@@ -1,0 +1,91 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: "Press Start 2P", system-ui;
+}
+main{
+  background-color: black;
+  height: 100vh;
+}
+.wrapper{
+  display: flex;
+  justify-content: space-between;
+}
+.reset{
+  background-color: white;
+  color: black;
+  padding: 20px 30px;
+  margin: 30px 10px;
+}
+.guess{
+  color: white;
+  padding: 20px 30px;
+  margin: 10px 10px;
+}
+.my-number h1{
+  color: white;
+  text-align: center;
+}
+.my-number p {
+  color: black;
+  background-color: white;
+  padding: 20px 30px;
+  font-size: 30px;
+display: flex;
+justify-self: center;
+text-align: center;
+margin-top: 30px;
+position: relative;
+top: 35px;
+}
+hr{
+  border: 2px solid white;
+}
+.bottom{
+  display: flex;
+  align-items: center;
+  justify-content:space-around;
+  margin-top: 40px;
+  gap: 30px;
+
+}
+.check input{
+border: 2px solid white;
+background-color: transparent;
+padding: 30px 20px;
+
+}
+.check p{
+  background-color: white;
+  color: black;
+  margin-top: 40px;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.guessed-number{
+color: white;
+}
+.your-score{
+  color: white;
+  margin-top: 50px;
+}
+label{
+  color: white;
+  display: block;
+}
+#Score,
+#High-Score{
+  background-color: transparent;
+  border: none;
+  padding: 10px 2px;
+}
+.score-box,
+.high-score{
+  display: flex;
+  align-items: center;
+  margin-top: 50px;
+}
