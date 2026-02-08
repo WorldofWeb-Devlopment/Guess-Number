@@ -5,19 +5,36 @@
 }
 body{
   font-family: "Press Start 2P", system-ui;
+   background-color: #000000;
+   
 }
 main{
-  background-color: black;
+ width: 100vw;
   height: 100vh;
   display: flex;
   flex-direction: column;
   width: 100vw;
-  /* align-items: center; */
   justify-content: space-around;
 }
 .wrapper{
   display: flex;
   justify-content: space-between;
+  align-items: center;
+}
+.random-number{
+  width: 100px;
+  height: auto;
+  color: black;
+   padding: 20px 30px;
+  font-size: 30px;
+  background-color: white;
+  display: flex;
+margin: 30px auto;
+position: relative;
+top: 60px;
+justify-content: center;
+align-items: center;
+
 }
 .reset{
   background-color: white;
@@ -30,21 +47,9 @@ main{
   padding: 20px 30px;
   margin: 10px 10px;
 }
-.my-number h1{
+.our-number{
   color: white;
   text-align: center;
-}
-.my-number p {
-  color: black;
-  background-color: white;
-  padding: 20px 30px;
-  font-size: 30px;
-display: flex;
-justify-self: center;
-text-align: center;
-margin-top: 30px;
-position: relative;
-top: 35px;
 }
 hr{
   border: 2px solid white;
@@ -52,7 +57,7 @@ hr{
 .bottom{
   display: flex;
   align-items: center;
-  justify-content:space-around;
+  justify-content:center;
   margin-top: 40px;
   gap: 30px;
 
@@ -61,14 +66,20 @@ hr{
 border: 2px solid white;
 background-color: transparent;
 padding: 30px 10px;
-
+width: 300px;
+margin: 10px auto;
 }
-.check p{
+.btn{
   background-color: white;
   color: black;
-  margin-top: 40px;
   padding: 20px 10px;
   text-align: center;
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  
+
+  
 }
 
 .guessed-number{
@@ -109,3 +120,65 @@ input{
   font-family: "Press Start 2P", system-ui;
   
 }
+.reset{
+  cursor: pointer;
+}
+
+/* media Query */
+
+@media screen and (max-width: 600px){
+  .wrapper{
+    display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+
+}
+.our-number{
+  font-size: 25px;
+}
+  .guess{
+    font-size: 20px;
+    display: block;
+  }
+  .reset{
+    display: block;
+  }
+  .guess{
+  color: white;
+  padding: 20px 30px;
+  margin: 10px 10px;
+}
+.bottom{
+  display: block;
+  align-items: center;
+  justify-content:space-around;
+  margin-top: 40px;
+  gap: 30px;
+}
+.checked{
+  position: relative;
+   left: 50%;
+  top: 50%;
+  transform: translate(-50%, 10%); 
+}
+.btn{
+  position: relative;
+   left: 50%;
+  top: 50%;
+  transform: translate(-50%, 30%);
+}
+.answer{
+  margin-top: 40px;
+  text-align: center;
+}
+.score-box,
+.high-score-box{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+}}
