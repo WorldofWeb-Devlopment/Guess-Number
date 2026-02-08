@@ -9,6 +9,11 @@ body{
 main{
   background-color: black;
   height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  /* align-items: center; */
+  justify-content: space-around;
 }
 .wrapper{
   display: flex;
@@ -55,7 +60,7 @@ hr{
 .check input{
 border: 2px solid white;
 background-color: transparent;
-padding: 30px 20px;
+padding: 30px 10px;
 
 }
 .check p{
@@ -69,6 +74,9 @@ padding: 30px 20px;
 .guessed-number{
 color: white;
 }
+.random-number{
+  padding: 10px 20px;
+}
 .your-score{
   color: white;
   margin-top: 50px;
@@ -77,15 +85,27 @@ label{
   color: white;
   display: block;
 }
-#Score,
-#High-Score{
-  background-color: transparent;
-  border: none;
-  padding: 10px 2px;
-}
+
 .score-box,
-.high-score{
+.high-score-box{
   display: flex;
   align-items: center;
   margin-top: 50px;
+  border: none;
+  outline: none;
+}
+.current-score,
+.high-score{
+  color: white;
+}
+.btn{
+  cursor: pointer;
+  align-self: center;
+}
+input{
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  font-family: "Press Start 2P", system-ui;
+  
 }
